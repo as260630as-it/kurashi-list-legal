@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>くらリスト サポート</title>
+  <style>
+    :root {
+      --ink: #382820;
+      --muted: #7a6058;
+      --accent: #ff5c52;
+      --bg0: #ffba82;
+      --bg1: #ffe8d6;
+      --bg2: #b0d0ff;
+      --card: rgba(255, 252, 248, 0.92);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      color: var(--ink);
+      line-height: 1.7;
+      background: linear-gradient(180deg, var(--bg0), var(--bg1) 42%, var(--bg2));
+      min-height: 100vh;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 16px 40px rgba(56, 40, 32, 0.12);
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 8px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 28px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: var(--accent); }
+    a { color: #c23b35; }
+    .tagline { font-size: 1.05rem; margin: 0 0 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>くらリスト サポート</h1>
+      <p class="tagline">くらしのリストを、ひとつに。</p>
+      <p class="meta">iOS アプリ「くらリスト」（KurashiList）</p>
+
+      <h2>よくある質問</h2>
+      <p><strong>アカウント登録は必要ですか？</strong><br />
+        アプリ独自の会員登録はありません。通常の買い物・ゴミ出し・家事・点数は、サインインなしで使えます。家族共有だけ、端末の Apple ID / iCloud サインインが必要です。</p>
+      <p><strong>家族とリストを共有するには？</strong><br />
+        設定 →「QR・リンクで招待する」で招待を作成し、相手が読み取るかリンクを開いて参加します。</p>
+      <p><strong>通知が来ないときは？</strong><br />
+        iOS の設定アプリ → くらリスト → 通知を許可してください。ゴミ出しは画面上部の通知時刻も確認できます。</p>
+      <p><strong>データを消したいときは？</strong><br />
+        家族共有中なら設定の「共有から退出する」。端末内データはアプリ削除で OS の手順に従って削除されます。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>
+        不具合報告・削除依頼などは
+        <a href="https://github.com/as260630as-it/kurashi-list/issues">GitHub Issues</a>
+        または App Store のアプリサポートからご連絡ください。
+      </p>
+
+      <h2>関連リンク</h2>
+      <ul>
+        <li><a href="./privacy.html">プライバシーポリシー</a></li>
+        <li><a href="https://github.com/as260630as-it/kurashi-list">ソースリポジトリ</a></li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>くらリスト プライバシーポリシー</title>
+  <style>
+    :root {
+      --ink: #382820;
+      --muted: #7a6058;
+      --accent: #ff5c52;
+      --bg0: #ffba82;
+      --bg1: #ffe8d6;
+      --bg2: #b0d0ff;
+      --card: rgba(255, 252, 248, 0.92);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      color: var(--ink);
+      line-height: 1.7;
+      background: linear-gradient(180deg, var(--bg0), var(--bg1) 42%, var(--bg2));
+      min-height: 100vh;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 16px 40px rgba(56, 40, 32, 0.12);
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 8px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 28px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: var(--accent); }
+    p, li { font-size: 0.98rem; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid rgba(56,40,32,0.12); text-align: left; padding: 10px 8px; vertical-align: top; }
+    a { color: #c23b35; }
+    .note { font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>くらリスト プライバシーポリシー</h1>
+      <p class="meta">最終更新日: 2026-12-04<br />アプリ: くらリスト（KurashiList） / Bundle ID: com.suzuki-kogyo.kurashilist</p>
+
+      <h2>1. 収集・保存するデータ</h2>
+      <p><strong>端末内（Core Data / 端末ストレージ）</strong></p>
+      <ul>
+        <li>買い物リスト、ゴミ出し予定、家事タスク、点数・完了履歴</li>
+        <li>表示名、プロフィールアイコン（絵文字または選択した写真）、カバー画像</li>
+        <li>アプリ設定（見た目、点数の ON/OFF、タブ構成など）</li>
+      </ul>
+      <p>これらのデータは、通常利用ではお使いの端末内に保存されます。</p>
+      <p><strong>家族共有を利用する場合（CloudKit / iCloud）</strong></p>
+      <p>家族ルームに参加すると、リストやメンバー情報などが Apple の CloudKit（コンテナ: iCloud.com.suzuki-kogyo.kurashilist）を通じて同期されます。同期ペイロードはアプリ側で暗号化（AES-GCM）して扱います。プロフィール写真を選んでいる場合、アバター画像も家族間で同期されることがあります。</p>
+      <p>家族共有には、端末の Apple ID / iCloud へのサインインが必要です。アプリ独自のユーザー登録やパスワードはありません。</p>
+
+      <h2>2. 広告（Google AdMob）とトラッキング</h2>
+      <p>本アプリは Google AdMob によるバナー広告を表示する場合があります。</p>
+      <ul>
+        <li>パーソナライズ広告のため、App Tracking Transparency（ATT）で追跡の許可を求めることがあります。</li>
+        <li>許可しなくてもアプリは利用できます。拒否時は非パーソナライズ広告の表示を試みます。</li>
+        <li>広告配信に伴い、デバイス識別子などの情報が Google に送信されることがあります。</li>
+      </ul>
+
+      <h2>3. 権限の利用目的</h2>
+      <table>
+        <thead><tr><th>権限</th><th>目的</th></tr></thead>
+        <tbody>
+          <tr><td>通知</td><td>ゴミ出し前日リマインド、担当依頼などのローカル／リモート通知</td></tr>
+          <tr><td>カメラ</td><td>家族招待用 QR コードの読み取り</td></tr>
+          <tr><td>写真</td><td>プロフィール用画像の選択（システムの写真ピッカー）</td></tr>
+        </tbody>
+      </table>
+
+      <h2>4. 第三者への提供</h2>
+      <ul>
+        <li><strong>Apple</strong>: iCloud / CloudKit による同期、プッシュ通知基盤</li>
+        <li><strong>Google</strong>: AdMob による広告配信</li>
+      </ul>
+      <p>上記以外の第三者へ、販売目的で個人データを提供することはありません。</p>
+
+      <h2>5. データの削除・管理</h2>
+      <ul>
+        <li><strong>共有から退出</strong>: 設定内の「共有から退出する」で、この端末の家族同期を停止できます。</li>
+        <li><strong>アプリの削除</strong>: 端末からアプリを削除すると、端末内のローカルデータは OS の手順に従って削除されます。</li>
+        <li><strong>CloudKit 上のデータ</strong>: 招待リンク再発行や他端末からの削除操作により、共有データが残る／無効化される場合があります。詳細な削除依頼は下記連絡先へご相談ください。</li>
+      </ul>
+
+      <h2>6. 子どもの利用</h2>
+      <p>本アプリは家族向けの家事・買い物管理を想定しています。保護者の監督のもとでご利用ください。</p>
+
+      <h2>7. ポリシーの変更</h2>
+      <p>内容を変更する場合は、本ページの最終更新日を改訂します。</p>
+
+      <h2>8. お問い合わせ</h2>
+      <p>
+        運営者: Akito Suzuki<br />
+        連絡先: App Store Connect のアプリサポート、または
+        <a href="https://github.com/as260630as-it/kurashi-list/issues">GitHub Issues</a><br />
+        アプリ名: くらリスト（KurashiList）
+      </p>
+      <p class="note"><a href="./support.html">サポートページ</a></p>
+    </article>
+  </main>
+</body>
+</html>
